@@ -1,0 +1,12 @@
+{
+  "name": "volleyball-duel-ws-server",
+  "version": "1.0.0",
+  "description": "WebSocket relay server for Volleyball Duel online mode",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
